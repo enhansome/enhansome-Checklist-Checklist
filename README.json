@@ -754,10 +754,10 @@
                     "language": "MDX",
                     "license": "MIT",
                     "last_commit": "2026-10-31T05:44:22Z",
-                    "open_issues": 25,
+                    "open_issues": 24,
                     "owner": "thedaviddias",
                     "repo": "Front-End-Checklist",
-                    "stars": 74872,
+                    "stars": 74893,
                     "topics": [
                       "ai-agent",
                       "ai-agents",
@@ -2049,7 +2049,7 @@
             "open_issues": 4,
             "owner": "draftdev",
             "repo": "startup-marketing-checklist",
-            "stars": 5684,
+            "stars": 5685,
             "topics": [
               "automation",
               "marketing",
@@ -2184,7 +2184,7 @@
                 "open_issues": 5,
                 "owner": "MacLemon",
                 "repo": "CongressChecklist",
-                "stars": 515,
+                "stars": 517,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:40:28.254Z"
@@ -2764,7 +2764,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:55:49.622Z",
+    "last_updated": "2026-12-01T05:02:30.166Z",
     "original_repository_info": {
       "archived": false,
       "description": "🌈  A Curated List of Checklists ✔︎✔︎",
