@@ -97,7 +97,7 @@
 * [Code Review](https://github.com/92bondstreet/code-review-front-end) ⭐ 36 | 🐛 0 | 📅 2014-05-11
 * [Feature Building](https://github.com/soleo/front-end-building-checklist) ⭐ 8 | 🐛 0 | 📅 2024-05-16
 * After Front-End Development
-  * by [thedaviddias](https://frontendchecklist.io/) | [Code](https://github.com/thedaviddias/Front-End-Checklist) ⭐ 74,893 | 🐛 24 | 🌐 MDX | 📅 2026-10-31
+  * by [thedaviddias](https://frontendchecklist.io/) | [Code](https://github.com/thedaviddias/Front-End-Checklist) ⭐ 74,909 | 🐛 24 | 🌐 MDX | 📅 2026-10-31
   * by [drublic](https://github.com/drublic/checklist) ⭐ 283 | 🐛 2 | 📅 2024-01-04
   * by [albburtsev](https://github.com/albburtsev/frontend-developer-checklist) ⭐ 34 | 🐛 0 | 📅 2015-02-03
   * by [ligershark](http://webdevchecklist.com/) | [Code](https://github.com/ligershark/webdevchecklist.com)
@@ -154,7 +154,7 @@
   * by [smtlaissezfaire](https://github.com/smtlaissezfaire/project_management/blob/master/project_management_checklist.txt) ⭐ 21 | 🐛 0 | 📅 2010-04-25
   * by [joelparkerhenderson](https://github.com/joelparkerhenderson/project_management_checklist) ⭐ 14 | 🐛 0 | 📅 2025-04-14
 * Open Source
-  * [README](https://github.com/ddbeck/readme-checklist/blob/master/checklist.md) ⭐ 667 | 🐛 3 | 📅 2025-12-12
+  * [README](https://github.com/ddbeck/readme-checklist/blob/master/checklist.md) ⭐ 668 | 🐛 3 | 📅 2025-12-12
   * [Contribution](https://github.com/process-bot/contribution-checklist)
   * Open Source Project
     * by [cfpb](https://github.com/cfpb/open-source-project-template/blob/master/opensource-checklist.md) ⭐ 216 | 🐛 6 | 📅 2023-03-04
@@ -174,7 +174,7 @@
 ## <a id="WordPress"></a>	WordPress
 
 * [Theme Approval Checklist for ThemeForest](https://github.com/hasinhayder/themeforest-wp-theme-approval-checklist) ⭐ 158 | 🐛 1 | 📅 2017-11-29
-* [Security](http://wpsecuritychecklist.org/items/) | [Code](https://github.com/RafaelFunchal/wordpress-security-checklist) ⭐ 126 | 🐛 0 | 🌐 SCSS | 📅 2026-11-13
+* [Security](http://wpsecuritychecklist.org/items/) | [Code](https://github.com/RafaelFunchal/wordpress-security-checklist) ⭐ 126 | 🐛 1 | 🌐 SCSS | 📅 2026-12-02
 * [SEO](https://github.com/douglasanro/wordpress-seo-checklist) ⭐ 33 | 🐛 0 | 📅 2017-08-27
 * Themes Review
   * by [thanhluu](https://github.com/thanhluu/wp-themes-review) ⭐ 40 | 🐛 1 | 📅 2015-10-21
@@ -232,7 +232,7 @@
 
 ## <a id="Miscellaneous"></a>Miscellaneous
 
-* [API Security](https://github.com/shieldfy/API-Security-Checklist) ⭐ 23,375 | 🐛 2 | 📅 2026-07-21
+* [API Security](https://github.com/shieldfy/API-Security-Checklist) ⭐ 23,377 | 🐛 2 | 📅 2026-07-21
 * [SaaS Security](https://cto-security-checklist.sqreen.io/) | [Code](https://github.com/sqreen/CTOSecurityChecklist) ⭐ 745 | 🐛 0 | 🌐 JavaScript | 📅 2023-03-09
 * [Microservice Oriented Architecture](https://github.com/paunin/soa-checklist) ⭐ 97 | 🐛 0 | 📅 2018-03-19
 * [DevOps](https://devops-security-checklist.sqreen.io/) | [Code](https://github.com/sqreen/DevOpsSecurityChecklist) ⭐ 85 | 🐛 0 | 🌐 HTML | 📅 2022-10-15
@@ -321,4 +321,4 @@ This work is licensed under a [Creative Commons Attribution 4.0 International Li
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._

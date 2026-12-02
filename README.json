@@ -757,7 +757,7 @@
                     "open_issues": 24,
                     "owner": "thedaviddias",
                     "repo": "Front-End-Checklist",
-                    "stars": 74893,
+                    "stars": 74909,
                     "topics": [
                       "ai-agent",
                       "ai-agents",
@@ -1587,7 +1587,7 @@
                 "open_issues": 3,
                 "owner": "ddbeck",
                 "repo": "readme-checklist",
-                "stars": 667,
+                "stars": 668,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:40:28.254Z"
@@ -1871,8 +1871,8 @@
             "id": 28694211,
             "language": "SCSS",
             "license": "GPL-2.0",
-            "last_commit": "2026-11-13T04:12:18Z",
-            "open_issues": 0,
+            "last_commit": "2026-12-02T06:57:55Z",
+            "open_issues": 1,
             "owner": "WP-Security-Checklist",
             "repo": "website",
             "stars": 126,
@@ -2543,7 +2543,7 @@
             "open_issues": 2,
             "owner": "shieldfy",
             "repo": "API-Security-Checklist",
-            "stars": 23375,
+            "stars": 23377,
             "topics": [
               "api",
               "jwt",
@@ -2764,7 +2764,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T05:02:30.166Z",
+    "last_updated": "2026-12-02T12:39:56.672Z",
     "original_repository_info": {
       "archived": false,
       "description": "🌈  A Curated List of Checklists ✔︎✔︎",
